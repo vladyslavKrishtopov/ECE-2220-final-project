@@ -1,0 +1,165 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1100mV 85C Model Setup 'snake_game:u_snake_game|snake_length[0]'
+Slack : -14.700
+TNS   : -98.437
+
+Type  : Slow 1100mV 85C Model Setup 'vgapll_inst|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : -10.774
+TNS   : -250.730
+
+Type  : Slow 1100mV 85C Model Setup 'CLOCK_50'
+Slack : -4.494
+TNS   : -4839.366
+
+Type  : Slow 1100mV 85C Model Hold 'vgapll_inst|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : -0.256
+TNS   : -0.256
+
+Type  : Slow 1100mV 85C Model Hold 'snake_game:u_snake_game|snake_length[0]'
+Slack : 0.222
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'CLOCK_50'
+Slack : 0.297
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'snake_game:u_snake_game|snake_length[0]'
+Slack : -3.495
+TNS   : -215.327
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'vgapll_inst|pll_inst|altera_pll_i|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 0.325
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'CLOCK_50'
+Slack : 9.212
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'vgapll_inst|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 19.144
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Setup 'snake_game:u_snake_game|snake_length[0]'
+Slack : -14.490
+TNS   : -97.207
+
+Type  : Slow 1100mV 0C Model Setup 'vgapll_inst|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : -10.563
+TNS   : -245.515
+
+Type  : Slow 1100mV 0C Model Setup 'CLOCK_50'
+Slack : -4.247
+TNS   : -4531.545
+
+Type  : Slow 1100mV 0C Model Hold 'vgapll_inst|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : -0.341
+TNS   : -0.341
+
+Type  : Slow 1100mV 0C Model Hold 'snake_game:u_snake_game|snake_length[0]'
+Slack : 0.073
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'CLOCK_50'
+Slack : 0.187
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'snake_game:u_snake_game|snake_length[0]'
+Slack : -3.522
+TNS   : -223.579
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'vgapll_inst|pll_inst|altera_pll_i|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 0.325
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'CLOCK_50'
+Slack : 9.275
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'vgapll_inst|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 19.086
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Setup 'snake_game:u_snake_game|snake_length[0]'
+Slack : -9.060
+TNS   : -60.412
+
+Type  : Fast 1100mV 85C Model Setup 'vgapll_inst|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : -6.809
+TNS   : -156.313
+
+Type  : Fast 1100mV 85C Model Setup 'CLOCK_50'
+Slack : -2.903
+TNS   : -2849.801
+
+Type  : Fast 1100mV 85C Model Hold 'vgapll_inst|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.032
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'CLOCK_50'
+Slack : 0.183
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'snake_game:u_snake_game|snake_length[0]'
+Slack : 0.206
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'snake_game:u_snake_game|snake_length[0]'
+Slack : -1.748
+TNS   : -92.010
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'vgapll_inst|pll_inst|altera_pll_i|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 0.325
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'CLOCK_50'
+Slack : 9.097
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'vgapll_inst|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 19.402
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'snake_game:u_snake_game|snake_length[0]'
+Slack : -8.115
+TNS   : -54.140
+
+Type  : Fast 1100mV 0C Model Setup 'vgapll_inst|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : -5.921
+TNS   : -135.738
+
+Type  : Fast 1100mV 0C Model Setup 'CLOCK_50'
+Slack : -2.330
+TNS   : -2359.594
+
+Type  : Fast 1100mV 0C Model Hold 'vgapll_inst|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : -0.164
+TNS   : -0.164
+
+Type  : Fast 1100mV 0C Model Hold 'CLOCK_50'
+Slack : 0.149
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'snake_game:u_snake_game|snake_length[0]'
+Slack : 0.199
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'snake_game:u_snake_game|snake_length[0]'
+Slack : -1.556
+TNS   : -83.224
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'vgapll_inst|pll_inst|altera_pll_i|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 0.325
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'CLOCK_50'
+Slack : 9.060
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'vgapll_inst|pll_inst|altera_pll_i|general[0].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 19.393
+TNS   : 0.000
+
+------------------------------------------------------------

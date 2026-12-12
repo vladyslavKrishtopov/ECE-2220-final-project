@@ -1,0 +1,2 @@
+Info (10281): Verilog HDL Declaration information at top.v(13): object "VGA_CLK" differs only in case from object "vga_clk" in the same scope File: C:/Users/krishtov-INS/Documents/final project/final project/top.v Line: 13
+Warning (10268): Verilog HDL information at snake_game.v(52): always construct contains both blocking and non-blocking assignments File: C:/Users/krishtov-INS/Documents/final project/final project/snake_game.v Line: 52
